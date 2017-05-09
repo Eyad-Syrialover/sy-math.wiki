@@ -4,9 +4,7 @@ The `isEven()` Method Is Used To Test Whether The Passed Number Is Even Or Not.
 ## Syntax:
 `Math.isEven(number);`
 ## Example:
-`Math.isEven(4); //Output true`
-
-`Math.isEven(9); //Output false`
+`Math.isEven(4); //Output true \nMath.isEven(9); //Output false`
 -------------------------
 # isOdd() (Available Since Version 1.0)
 ## Description:
