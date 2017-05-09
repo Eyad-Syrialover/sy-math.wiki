@@ -1,4 +1,4 @@
-# isEven()
+# isEven() (Available Since Version 1.0)
 ## Description:
 The `isEven()` Method Is Used To Test Whether The Passed Number Is Even Or Not.
 ## Syntax:
@@ -8,7 +8,7 @@ The `isEven()` Method Is Used To Test Whether The Passed Number Is Even Or Not.
 
 `Math.isEven(9); //Output false`
 -------------------------
-# isOdd()
+# isOdd() (Available Since Version 1.0)
 ## Description:
 The `isOdd()` Method Is Used To Test Whether The Passed Number Is Odd Or Not.
 ## Syntax:
@@ -18,7 +18,7 @@ The `isOdd()` Method Is Used To Test Whether The Passed Number Is Odd Or Not.
 
 `Math.isOdd(9); //Output true`
 -------------------------
-# EvenOrOdd()
+# EvenOrOdd() (Available Since Version 1.0)
 ## Description:
 The `EvenOrOdd()` Method Is Used To Test Whether The Passed Number Is Even Or Odd.
 ## Syntax:
