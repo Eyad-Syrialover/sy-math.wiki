@@ -1,4 +1,4 @@
-#isDividable()
+# isDividable()
 ## Description:
 The `isDividable()` Method Is Used To Check Whether The Remainder Of The Division Of The Passed Number In The First Parameter Over The Passed Number In The Second Parameter Is Equal To ZERO.
 ## Syntax:
